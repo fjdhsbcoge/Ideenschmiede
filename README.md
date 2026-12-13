@@ -62,13 +62,13 @@ Mechanismus.
 
 ## Der Stand des Projektes
 
-**Die Demo ist aktuell und vollständig anklickbar:**
+**Die Demo soll einen Eindruck über den Funktionsumfang liefern:**
 
 ### **https://ideenschmiede-forum.de/**
 
-Sie zeigt den vollständigen Ablauf – von der veröffentlichten Idee über Abstimmung
-und Beteiligung bis zum Team, das baut. Alle Seiten sind begehbar, alle Rollen
-umschaltbar.
+Alle Seiten sind begehbar, alle Rollen
+umschaltbar. Die Demo ist KI- generiert anhand der Dokumente:
+Vision.md , Architecture.md und Build.md.
 
 **Was funktioniert:** Die gesamte Oberfläche ist gebaut und benutzbar. Das Fundament
 für echte Konten und echte Zahlungen steht ebenfalls – Anmeldung per Bitcoin-Wallet,
