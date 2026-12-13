@@ -87,7 +87,7 @@ Darstellung auf dem Telefon in Ordnung bringen. Dann der öffentliche Start.
 Der vollständige Gedanke – Nutzerflüsse, Beteiligungsformen, Föderation,
 Sicherungen – steht in **[VISION.md](VISION.md)**.
 
-Zusätzlich gibt es ein Whitepaper: **[Whitepaper.pdf](whitepaper.pdf)**.
+Zusätzlich gibt es ein Whitepaper: **[Whitepaper.pdf](Ideenschmiede_Whitepaper.pdf)**.
 
 ---
 
