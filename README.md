@@ -22,8 +22,8 @@ Jeder Akteur soll entsprechend seines Aufwands und Risikos am Erfolg beteiligt w
 ## Die Überzeugung dahinter
 
 **Fortschritt ist nichts böses.** Es ist nur wichtig, dass er den Menschen dient und ihnen hilft sich positiv zu 
-entwickeln. Die Ideenschmiede soll Frust bei allen Beteiligten verringern - von drr Idee zum Produkt und Gewinn und damit Fortschritt erleichtern.
-Gleichzeit soll ein 2/3- Veto Voting Ideen verhindern, die Nutzer abschrecken.
+entwickeln. Die Ideenschmiede soll Frust bei allen Beteiligten verringern - und damit Fortschritt erleichtern.
+Gleichzeit soll ein 2/3- Veto Voting für eine Rückkopplung sorgen, damit wird nicht in einer Technik- Dystopie landen..
 
 **Keine KYC Daten** Wer ein Abonnement bezahlt, ist dabei. Kein Ausweis,
 keine Telefonnummer, kein Bewerbungsverfahren, keine Einladung durch eine Gruppe.
