@@ -1,6 +1,6 @@
 # Ideenschmiede
 
-**The Marketplace for Ideas**
+**Der Marktplatz für Ideen**
 
 *Die Wertschöpfungskette von der Idee zum Produkt – neu gedacht.*
 
@@ -8,19 +8,24 @@
 
 Eine gute Idee stirbt meist nicht an sich selbst. Sie stirbt daran, dass niemand
 sie sieht, dass niemand Zeit hat, sie zu bauen, und dass niemand früh Geld dafür
-gibt. Wer eine Idee hat, wird nicht gefragt. Wer bauen kann, weiß nicht, was.
-Wer investieren würde, darf nicht.
+gibt. Kreative, Macher und Kapitalgeber sind oft notwendig, um etwas geoßes zu schaffen.
 
-Die Ideenschmiede setzt diese drei an einen Tisch – und lässt sie an **demselben
-Ergebnis** verdienen.
+Die Ideenschmiede setzt diese drei an einen Tisch – und lässt sie an dem
+Ergebnis verdienen.
 
 - **Ideengeber** veröffentlichen ihre Idee und verdienen an ihrem Erfolg.
 - **Macher** bewerben sich mit einem Plan und bauen sie.
 - **Geldgeber** finanzieren direkt, ohne Zwischeninstanz.
 
+Jeder Akteur soll entsprechend seines Aufwands und Risikos am Erfolg beteiligt werden.
+
 ## Die Überzeugung dahinter
 
-**Geld ist das einzige Tor.** Wer ein Abonnement bezahlt, ist dabei. Kein Ausweis,
+**Fortschritt ist nichts böses.** Es ist nur wichtig, dass er den Menschen dient und ihnen hilft sich positiv zu 
+entwickeln. Die Ideenschmiede soll Frust bei allen Beteiligten verringern - von drr Idee zum Produkt und Gewinn und damit Fortschritt erleichtern.
+Gleichzeit soll ein 2/3- Veto Voting Ideen verhindern, die Nutzer abschrecken.
+
+**Keine KYC Daten** Wer ein Abonnement bezahlt, ist dabei. Kein Ausweis,
 keine Telefonnummer, kein Bewerbungsverfahren, keine Einladung durch eine Gruppe.
 Damit ist der Zugang für jeden gleich – und niemand muss einer Plattform seine
 Identität geben.
@@ -31,9 +36,6 @@ Stimmrecht. Wer zahlt, entscheidet mit – nicht wer am meisten zahlt.
 **Die Plattform hält kein Geld.** Zahlungen fließen direkt zwischen den Beteiligten.
 Es gibt kein Treuhandkonto, das man sperren, pfänden oder missbrauchen könnte.
 
-**Macher und Geldgeber teilen dasselbe Risiko.** Beide sind am selben Ergebnis
-beteiligt. Wer eine Idee baut, verdient an ihr – und wer sie finanziert, auch.
-
 **Transparenz ersetzt Verträge.** Umsatzberichte sind öffentlich, Entscheidungen
 nachvollziehbar. Vertrauen soll aus Nachvollziehbarkeit entstehen, nicht aus
 Anwälten.
@@ -42,36 +44,20 @@ Anwälten.
 
 ```
 1. Diskussion     Eine Idee wird veröffentlicht. Jeder kann lesen und antworten.
-2. Abstimmung     Die Gemeinschaft entscheidet, ob die Idee weitergeht.
-3. Beteiligung    Die Idee wird finanziert - direkt, von Person zu Person.
+2. Abstimmung     Die Gemeinschaft entscheidet, ob die Idee angenommen wird.
+3. Beteiligung    Die Idee wird finanziert - direkt, von Person zu Person. 
+                  Das sichert Investoren die Pole-Position für Serie A Anteile.
 4. Teams          Macher bewerben sich. Geldgeber wählen, wem sie vertrauen.
-5. Bauen          In Abschnitten, jeder mit eigener Freigabe.
-6. Ernte          20 % an die Idee, 80 % an die, die gebaut haben.
+5. Bauen          In Abschnitten, jeder mit eigener Freigabe nach Meilensteinen.
+6. Ernte          Nach Anteilen.
 ```
 
-## Die Aufteilung
+## Die Ablauf von Investitionen:
 
-**Wenn investiert wird** – das Geld kommt da an, wo es gebraucht wird:
 
-```
-100 % Investition
-├── 15 %  an den Ideengeber - sofort, als Anerkennung
-├──  5 %  an frühe Mitdenker
-└── 80 %  an das Team, das baut
-```
-
-**Wenn gebaut und verdient wird** – beide Seiten ernten:
-
-```
-100 % Umsatz des Teams
-├── 20 %  an alle, die an der IDEE beteiligt sind
-└── 80 %  an alle, die am TEAM beteiligt sind
-```
-
-Zwei getrennte Beteiligungen, und das ist Absicht: Die Idee trägt, wenn **irgendein**
-Team sie zum Erfolg bringt. Das Team trägt, wenn **dieses** Team liefert. Wer an
-einer Idee beteiligt ist, setzt darauf, dass sie funktioniert – nicht darauf, dass
-ein bestimmtes Team es schafft.
+1. Ideen-Finanzierung   Hier gehen 15% direkt an den Ideengeber, 5% an die wichtigsten Mitdenker. Sichert den eigenen Platz im Serie A- Funding.
+2. Serie A              Investoren können hier ihre verbliebenen 80% in das Team ihrer Wahl investieren.
+3. Serie B, C,...       Hier kann direkt investiert werden.     
 
 **Warum mehrere Teams dieselbe Idee bauen dürfen:** Eine Idee ist kein Besitz, der
 vergeben wird. Konkurrenz um die beste Umsetzung ist kein Fehler, sondern der
@@ -100,6 +86,8 @@ Darstellung auf dem Telefon in Ordnung bringen. Dann der öffentliche Start.
 
 Der vollständige Gedanke – Nutzerflüsse, Beteiligungsformen, Föderation,
 Sicherungen – steht in **[VISION.md](VISION.md)**.
+
+Zusätzlich gibt es ein Whitepaper: **[Whitepaper.pdf](whitepaper.pdf)**.
 
 ---
 
