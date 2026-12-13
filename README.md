@@ -8,7 +8,7 @@
 
 Eine gute Idee stirbt meist nicht an sich selbst. Sie stirbt daran, dass niemand
 sie sieht, dass niemand Zeit hat, sie zu bauen, und dass niemand früh Geld dafür
-gibt. Kreative, Macher und Kapitalgeber sind oft notwendig, um etwas geoßes zu schaffen.
+gibt. Kreative, Macher und Kapitalgeber sind oft notwendig, um etwas Großes zu schaffen.
 
 Die Ideenschmiede setzt diese drei an einen Tisch – und lässt sie an dem
 Ergebnis verdienen.
