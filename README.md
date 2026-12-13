@@ -36,9 +36,6 @@ Stimmrecht. Wer zahlt, entscheidet mit – nicht wer am meisten zahlt.
 **Die Plattform hält kein Geld.** Zahlungen fließen direkt zwischen den Beteiligten.
 Es gibt kein Treuhandkonto, das man sperren, pfänden oder missbrauchen könnte.
 
-**Transparenz ersetzt Verträge.** Umsatzberichte sind öffentlich, Entscheidungen
-nachvollziehbar. Vertrauen soll aus Nachvollziehbarkeit entstehen, nicht aus
-Anwälten.
 
 ## Wie es abläuft
 
@@ -87,7 +84,7 @@ Darstellung auf dem Telefon in Ordnung bringen. Dann der öffentliche Start.
 Der vollständige Gedanke – Nutzerflüsse, Beteiligungsformen, Föderation,
 Sicherungen – steht in **[VISION.md](VISION.md)**.
 
-Zusätzlich gibt es ein Whitepaper: **[Whitepaper.pdf](Ideenschmiede_Whitepaper.pdf)**.
+Zusätzlich gibt es ein Whitepaper: **[Whitepaper.pdf](docs/Ideenschmiede_Whitepaper.pdf)**.
 
 ---
 
